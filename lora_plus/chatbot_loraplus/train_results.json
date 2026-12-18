@@ -1,0 +1,10 @@
+{
+  "epoch": 1.0,
+  "lr_ratio": 16,
+  "peak_memory_mb": 2896.92333984375,
+  "total_flos": 2627181040926720.0,
+  "train_loss": 2.3802495066967073,
+  "train_runtime": 510.2089,
+  "train_samples_per_second": 9.31,
+  "train_steps_per_second": 1.164
+}
