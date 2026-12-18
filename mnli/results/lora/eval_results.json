@@ -1,0 +1,16 @@
+{
+    "epoch": 5.0,
+    "epoch_mm": 5.0,
+    "eval_accuracy": 0.8442180156707764,
+    "eval_accuracy_mm": 0.8441822528839111,
+    "eval_loss": 0.41058096289634705,
+    "eval_loss_mm": 0.40700453519821167,
+    "eval_runtime": 17.8098,
+    "eval_runtime_mm": 17.0996,
+    "eval_samples": 9815,
+    "eval_samples_mm": 9832,
+    "eval_samples_per_second": 551.1,
+    "eval_samples_per_second_mm": 574.985,
+    "eval_steps_per_second": 68.895,
+    "eval_steps_per_second_mm": 71.873
+}

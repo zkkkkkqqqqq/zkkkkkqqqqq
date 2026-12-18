@@ -1,0 +1,10 @@
+torch==2.9.1
+transformers==4.57.3
+peft==0.18.1
+datasets==4.4.1
+accelerate==1.12.0
+evaluate==0.4.6
+numpy==2.5.4
+matplotlib==3.11.2
+tensorboard==2.22.0
+scikit-learn==1.9.1
